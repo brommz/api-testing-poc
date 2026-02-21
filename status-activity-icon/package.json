@@ -1,0 +1,43 @@
+{
+  "name": "status-activity-icon",
+  "displayName": "Status Activity Icon",
+  "description": "Shows a status icon (from a workspace config) inside an Activity Bar view.",
+  "version": "0.0.1",
+  "publisher": "you",
+  "engines": {
+    "vscode": "^1.50.0"
+  },
+  "activationEvents": [
+    "onStartupFinished",
+    "onCommand:statusIcon.openConfig"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "statusIcon.openConfig",
+        "title": "Open Status Config"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "statusIcon",
+          "title": "Status",
+          "icon": "media/default-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "statusIcon": [
+        {
+          "id": "statusView",
+          "name": "Status"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "node -e \"console.log('prepublish')\""
+  }
+}

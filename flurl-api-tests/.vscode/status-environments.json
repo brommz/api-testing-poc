@@ -1,0 +1,16 @@
+{
+  "environments": [
+    {
+      "name": "dev",
+      "baseUrl": "https://dev.api.example.com"
+    },
+    {
+      "name": "preprod",
+      "baseUrl": "https://preprod.api.example.com"
+    },
+    {
+      "name": "hotfix",
+      "baseUrl": "https://hotfix.api.example.com"
+    }
+  ]
+}
